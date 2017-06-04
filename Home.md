@@ -36,6 +36,13 @@
 * IIS (WebServer on Windows): https://technet.microsoft.com/en-us/library/hh994592(v=ws.11).aspx
 * IIS Rewrite (Powerful rules to implement URLs on IIS): https://www.iis.net/downloads/microsoft/url-rewrite
 
+#4.1 Montar ambiente Linux
+* PHP 7.1.5 (Language):https://askubuntu.com/questions/856793/upgrade-to-the-specific-php-7-1-from-php-7-0-in-ubuntu-16-04
+* PHPStorm EAP (Development IDE): https://confluence.jetbrains.com/display/PhpStorm/PhpStorm+Early+Access+Program
+http://www.edivaldobrito.com.br/ide-phpstorm-no-linux/
+* Composer (Dependency Manager for PHP): https://pt.stackoverflow.com/questions/118467/como-instalar-o-composer-globalmente-no-linux
+* Cycligent (client for GIT): https://www.cycligent.com/git-tool
+
 ## 5.	Instrução:
 
 * Após todas as instalações definir a seguinte variável de ambiente:
