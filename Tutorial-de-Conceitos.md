@@ -5,4 +5,4 @@
 * https://www.infoq.com/br/presentations/principios-solid
 
 **Conceito e Prática:**
-http://www.eduardopires.net.br/2015/01/solid-teoria-e-pratica/
+* http://www.eduardopires.net.br/2015/01/solid-teoria-e-pratica/
