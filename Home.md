@@ -28,6 +28,7 @@
 
 ## 4.	Montar ambiente Windows:
 * PHP 7.1.5 (Language): https://secure.php.net/downloads.php
+* PHP Unit: https://phpunit.de
 * PHPStorm EAP (Development IDE): https://confluence.jetbrains.com/display/PhpStorm/PhpStorm+Early+Access+Program
 * Cmder (Console Emulator): http://cmder.net/
 * Composer (Dependency Manager for PHP): https://getcomposer.org/download/
