@@ -44,6 +44,14 @@ http://www.edivaldobrito.com.br/ide-phpstorm-no-linux/
 * Composer (Dependency Manager for PHP): https://pt.stackoverflow.com/questions/118467/como-instalar-o-composer-globalmente-no-linux
 * Cycligent (client for GIT): https://www.cycligent.com/git-tool
 
+#4.2 Configurar PHPUnit
+* Após download do arquivo phpunit.phar (para phpunit-*.*.*.phar, renomeie removendo a versão da nomenclatura), salve  arquivo na raiz do php instalada e com sua variável de ambiente definida (ver instrução 5).
+* Abra o Cmder e execute os seguintes comandos:
+ > cd C:\<RAIZ PHP>
+ > echo @php "%~dp0phpunit.phar" %* > phpunit.cmd
+ > phpunit --version
+* Você deverá receber a seguinte mensagem: **PHPUnit *.*.* by Sebastian Bergmann and contributors.**
+
 ## 5.	Instrução:
 
 * Após todas as instalações definir a seguinte variável de ambiente:
